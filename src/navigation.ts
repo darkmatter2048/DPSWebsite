@@ -42,18 +42,10 @@ export const footerData = {
       ],
     },
     {
-      title: '鸣谢',
-      links: [
-        { text: '乔星欢', href: 'https://www.qiaoxh.com/?from=dyblog.online' },
-        { text: 'DevPole', href: 'https://www.devpole.com/?from=dyblog.online' },
-      ],
-    },
-    {
       title: '友链',
       links: [
         { text: '星之墨辰', href: 'https://space.bilibili.com/501149848?from=dyblog.online' },
         { text: '玄离199', href: 'https://space.bilibili.com/67079745?from=dyblog.online' },
-        { text: 'vladelaina', href: 'https://vladelaina.com/' },
         { text: '是玄夜不是玄月', href: 'https://space.bilibili.com/353516833' },
       ],
     },
