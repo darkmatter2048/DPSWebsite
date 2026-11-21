@@ -7,10 +7,6 @@ export const headerData = {
       href: '/homes/startup#features',
     },
     {
-      text: '捐赠',
-      href: 'https://dyblog.online/donate',
-    },
-    {
       text: '探索',
       href: 'https://dyblog.online/apps',
     },
@@ -38,7 +34,6 @@ export const footerData = {
       title: '关于软件',
       links: [
         { text: '隐私政策', href: '/privacy' },
-        { text: '捐赠', href: 'https://dyblog.online/donate' },
       ],
     },
     {
