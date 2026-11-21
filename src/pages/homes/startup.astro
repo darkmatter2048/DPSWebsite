@@ -41,7 +41,7 @@ const metadata = {
     </Fragment>
 
     <Fragment slot="subtitle">
-      <span class="font-semibold">——支持批处理的多功能图像处理工具箱，完全离线运行，无需联网</span>
+      <span class="font-semibold">——支持批处理的多功能图像、视频与 PDF 处理工具箱</span>
     </Fragment>
     <Fragment slot="image">
       <div class="carousel-wrapper relative w-full max-w-4xl mx-auto">
@@ -191,7 +191,7 @@ const metadata = {
 
   <Features2
     title="我为什么要开发 DaYe PhotoStudio 3？"
-    subtitle="在日常工作和创作中，图像处理、视频处理、PDF 转换等需求无处不在。市面上的工具要么收费昂贵，要么需要联网上传隐私数据。DPS3 的初衷就是打造一款完全离线、完全免费、功能全面的图像处理工具箱，让每个人都能高效处理图片，无需担心隐私泄露。"
+    subtitle="在日常工作和创作中，图像处理、视频处理、PDF 转换等需求无处不在。DPS3 的初衷是打造一款功能全面的图像处理工具箱，让用户高效处理图片。"
   >
     <Fragment slot="bg">
       <div class="absolute inset-0 bg-blue-50 dark:bg-transparent"></div>
@@ -202,9 +202,9 @@ const metadata = {
 
   <Stats
     title="DaYe PhotoStudio 3 版本信息"
-    subtitle="当前版本：v0.5.2 | 支持 Windows 平台（后续支持 macOS、Linux）"
+    subtitle="当前版本：v0.5.3 | 支持 Windows 平台（后续支持 macOS、Linux）"
     stats={[
-      { title: '功能总数', amount: '25' },
+      { title: '功能总数', amount: '27' },
     ]}
   />
 
@@ -253,7 +253,7 @@ const metadata = {
       {
         title: '安全可靠',
         description:
-          '完全离线运行，无需联网。所有处理均在本地完成，你的图片和隐私数据不会上传到任何服务器。',
+          '图像、视频和文档处理在本机进行，购买及支付验证需要联网。',
         icon: 'flat-color-icons:template',
       },
       {
@@ -274,7 +274,7 @@ const metadata = {
   <Features
     id="features"
     title="软件功能及特点"
-    subtitle="DaYe PhotoStudio 3 是一款支持批处理的多功能图像处理工具箱，涵盖图像处理、视频处理、PDF 处理三大类别，共计 25 项实用功能。完全离线运行，无需联网，保护你的隐私安全。"
+    subtitle="DaYe PhotoStudio 3 涵盖图像处理、视频处理、PDF 处理三大类别，共计 27 项实用功能。图像、视频和文档处理在本机进行。"
     columns={3}
     items={[
       {
@@ -364,7 +364,7 @@ const metadata = {
       {
         title: '文件快传',
         description:
-          '局域网内快速传输文件，无需数据线，即传即达。',
+          '在同一局域网内，通过手机扫码将文件上传到电脑。',
         icon: 'tabler:file-upload',
       },
       {
@@ -392,9 +392,9 @@ const metadata = {
         icon: 'tabler:file-type-pdf',
       },
       {
-        title: 'PDF 转 Word',
+        title: '图片型 PDF 转 Word',
         description:
-          '将 PDF 文档转换为可编辑的 Word 文件，保留排版格式。',
+          '识别图片型 PDF 页面中的文字和排版，生成 Word 文档。',
         icon: 'tabler:file-type-doc',
       },
       {
@@ -418,8 +418,18 @@ const metadata = {
       {
         title: '图片转 PDF',
         description:
-          '将多张图片合并转换为一个 PDF 文件，支持页面排版。',
+          '识别图片文字和排版，生成可搜索的 PDF。',
         icon: 'tabler:file-plus',
+      },
+      {
+        title: '图片转图片型 PDF',
+        description: '按顺序将原图合成为 PDF。',
+        icon: 'tabler:photo',
+      },
+      {
+        title: 'PDF 压缩',
+        description: '优化 PDF 文件大小，可选择压缩图片。',
+        icon: 'tabler:arrows-minimize',
       },
     ]}
   />
@@ -464,9 +474,9 @@ const metadata = {
         icon: 'tabler:file-type-pdf',
       },
       {
-        title: 'PDF 转 Word',
+        title: '图片型 PDF 转 Word',
         description:
-          '将 PDF 文档精确转换为可编辑的 Word 文档，保留原有排版和格式。',
+          '识别扫描页面的文字和排版，生成 Word 文档。',
         icon: 'tabler:file-type-doc',
       },
       {
@@ -478,20 +488,30 @@ const metadata = {
       {
         title: 'PDF 分割',
         description:
-          '按页码范围拆分 PDF，提取指定页面或每页独立保存。',
+          '将 PDF 拆分为独立文件，支持每页或每 N 页分割。',
         icon: 'tabler:scissors',
       },
       {
         title: 'PDF 合并',
         description:
-          '将多个 PDF 文件合并为一个，支持拖拽排序和页面范围选择。',
+          '将多个 PDF 文件按顺序合并为一个文件。',
         icon: 'tabler:folders',
       },
       {
         title: '图片转 PDF',
         description:
-          '将单张或多张图片合并转换成一个 PDF 文件，支持页面尺寸和方向设置。',
+          '识别图片文字和排版，生成可搜索的 PDF。',
         icon: 'tabler:file-plus',
+      },
+      {
+        title: '图片转图片型 PDF',
+        description: '按顺序将原图合成为 PDF，保留图片内容。',
+        icon: 'tabler:photo',
+      },
+      {
+        title: 'PDF 压缩',
+        description: '优化 PDF 文件大小，可选择无损优化或压缩图片。',
+        icon: 'tabler:arrows-minimize',
       },
     ]}
   />
@@ -503,19 +523,19 @@ const metadata = {
     title="📢 常见问题以及解答"
     items={[
       {
-        title: 'DaYe PhotoStudio 3 是免费的吗？',
+        title: 'DaYe PhotoStudio 3 如何购买？',
         description:
-          '完全免费！现在下载即可永久免费使用DaYe PhotoStudio 3 的全部功能！',
+          '支付 89 元购买软件授权，解锁后即可在本机使用全部功能。',
       },
       {
         title: 'DPS3 需要联网使用吗？',
         description:
-          '不需要。DPS3 完全离线运行，所有图像处理、AI 推理均在本地完成，不会上传任何数据到服务器，充分保护你的隐私。',
+          '购买和支付验证需要联网。图像、视频和文档处理在本机进行；文件快传需要连接同一局域网。',
       },
       {
         title: 'DPS3 支持哪些操作系统？',
         description:
-          '当前版本 (v0.5.2) 支持 Windows 平台。后续版本将陆续支持 macOS 和 Linux 系统，敬请期待。',
+          '当前版本 (v0.5.3) 支持 Windows 平台。后续版本将陆续支持 macOS 和 Linux 系统，敬请期待。',
       },
       {
         title: '软件提示“发生未知错误”，该如何解决？',
@@ -604,7 +624,7 @@ const metadata = {
   >
     <Fragment slot="title">立即使用 DaYe PhotoStudio 3</Fragment>
     <Fragment slot="subtitle">
-      支持批处理的图像处理工具箱，完全离线，即装即用
+      支持批处理的图像、视频和 PDF 处理工具箱
     </Fragment>
   </CallToAction>
 </Layout>

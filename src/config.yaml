@@ -11,7 +11,7 @@ metadata:
   title:
     default: DaYe PhotoStudio 3
     template: '%s — DaYe PhotoStudio 3'
-  description: "\U0001F4F7 支持批处理的多功能图像处理工具箱，完全离线运行，无需联网——智能抠图、超分放大、格式转换、PDF 处理等 25 项实用功能。"
+  description: "\U0001F4F7 支持批处理的多功能工具箱，涵盖图像、视频和 PDF 处理，共 27 项实用功能。"
   robots:
     index: true
     follow: true
