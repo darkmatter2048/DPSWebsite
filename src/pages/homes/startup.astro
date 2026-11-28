@@ -17,6 +17,8 @@ import uiDark from '~/assets/images/ui_dark.png';
 const metadata = {
   title: '主页',
 };
+
+const downloadUrl = 'https://pan.quark.cn/s/af35d67635e5';
 ---
 
 <Layout metadata={metadata}>
@@ -28,8 +30,8 @@ const metadata = {
       {
         variant: 'primary',
         target: '_blank',
-        text: '下载 (Windows)',
-        href: 'https://pan.quark.cn/s/af35d67635e5',
+        text: '下载 (Windows/MacOS)',
+        href: downloadUrl,
         icon: 'tabler:download',
       },
       { text: '常见问题', href: '#faqs' },
@@ -202,7 +204,7 @@ const metadata = {
 
   <Stats
     title="DaYe PhotoStudio 3 版本信息"
-    subtitle="当前版本：v0.5.3 | 支持 Windows 平台（后续支持 macOS、Linux）"
+    subtitle="当前版本：v0.5.3 | 支持 macOS（Apple Silicon，14 及以上）和 Windows"
     stats={[
       { title: '功能总数', amount: '27' },
     ]}
@@ -259,7 +261,7 @@ const metadata = {
       {
         title: '持续更新',
         description:
-          '我们致力于不断改进和更新 DaYe PhotoStudio 3，后续将支持 macOS 和 Linux 平台，为你提供最佳的使用体验。',
+          'DaYe PhotoStudio 3 已支持 macOS 和 Windows。我们会持续改进功能与使用体验。',
         icon: 'flat-color-icons:voice-presentation',
       },
     ]}
@@ -535,7 +537,7 @@ const metadata = {
       {
         title: 'DPS3 支持哪些操作系统？',
         description:
-          '当前版本 (v0.5.3) 支持 Windows 平台。后续版本将陆续支持 macOS 和 Linux 系统，敬请期待。',
+          '当前版本 (v0.5.3) 支持 macOS 和 Windows。macOS 版适用于 Apple Silicon 芯片、macOS 14 及以上系统；Linux 版暂未提供。',
       },
       {
         title: '软件提示“发生未知错误”，该如何解决？',
@@ -616,8 +618,8 @@ const metadata = {
       {
         variant: 'primary',
         target: '_blank',
-        text: '下载 (Windows)',
-        href: 'https://pan.quark.cn/s/af35d67635e5',
+        text: '下载 (Windows/MacOS)',
+        href: downloadUrl,
         icon: 'tabler:download',
       },
     ]}

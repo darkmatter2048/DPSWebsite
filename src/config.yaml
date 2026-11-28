@@ -11,7 +11,7 @@ metadata:
   title:
     default: DaYe PhotoStudio 3
     template: '%s — DaYe PhotoStudio 3'
-  description: "\U0001F4F7 支持批处理的多功能工具箱，涵盖图像、视频和 PDF 处理，共 27 项实用功能。"
+  description: "DaYe PhotoStudio 3 支持 macOS 和 Windows，提供图像、视频与 PDF 批处理及文档转换工具。"
   robots:
     index: true
     follow: true
